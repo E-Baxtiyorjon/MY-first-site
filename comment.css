@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+      font-family: "Roboto", sans-serif;
+
+}
+
+.item1{
+    width: 700px;
+    height: 500px;
+    border: 3px solid pink;
+    border-style: groove;
+}
+
+.item1 h1{
+    font-size: 1;
+    margin-top: 60px;
+}
+
+
+.item1 li{
+    font-size: 23px;
+    margin-left: 30px;
+}
+
+.con img{
+    width: 200px;
+    height: 250px;
+    transform: translate(-70px);
+}
+
+.con{
+    display: flex;
+    gap: 60px;
+    margin-left: 60px;
+}
+
+/* righteous
+ */
+
+
+
+
+
+
+
+

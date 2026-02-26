@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap');
+
+*{
+    margin: 0 auto;
+    padding: 0;
+}
+
+.box{
+ 
+    transform: translateY(200px);
+    width: 450px;
+    height: 200px;
+    background-color: #fff;
+    box-shadow: 1px 1px 4px 4px;
+      font-family: "Righteous", sans-serif;
+       text-align: center;
+       
+}
+
+h3{
+    padding-top: 40px;
+    color: #333;
+   
+}
+
+.adiv{
+    display: flex;
+    gap: 50px;
+    margin-left: 40px;
+}
+.bg-main{
+     background-image: url(bg.png); 
+     background-repeat: no-repeat; 
+    background-color: black;
+    margin: 0;
+    width: 1239px;
+    height: 600px;
+    margin-left: 80px;
+}
+
+
+
+
+
+
+
+
+
+
+
